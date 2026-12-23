@@ -1,0 +1,11 @@
+{
+  "name": "time-card-debt-grade-calculators",
+  "version": "1.0.0",
+  "description": "Time card, debt payoff and weighted grade calculations in plain JavaScript. No dependencies.",
+  "main": "calc.js",
+  "scripts": { "test": "node test.mjs", "example": "node examples/examples.js" },
+  "keywords": ["time-card", "timesheet", "overtime", "debt-snowball", "debt-avalanche", "grade-calculator"],
+  "homepage": "https://lindenbyte-studio.github.io/tools/time-card-calculator.html",
+  "license": "MIT",
+  "private": true
+}
